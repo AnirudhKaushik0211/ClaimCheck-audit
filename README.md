@@ -1,0 +1,33 @@
+# ClaimCheck-audit
+Do food claims on Indian packaged foods match their ingredient lists? This project checks claims such as "no added sugar", "no preservatives" and "high protein" against the ingredient text and nutrition numbers in [Open Food Facts](https://world.openfoodfacts.org) (OFF), using rules read from the FSS (Advertising and Claims) Regulations, 2018, compendium Version IV (14.12.2022).
+
+**Results page** (counts only, no product or brand names): <https://anirudhkaushik0211.github.io/ClaimCheck-audit/>
+**Browser extension** that runs the same rules on Amazon.in product pages: <https://github.com/AnirudhKaushik0211/ClaimCheck-extension>
+
+## What you will find
+- Only about 15% of claim-labelled Indian products in OFF have any nutrition data, so most nutrient claims cannot be checked from public data. The tool says "cannot check" instead of guessing.
+- A verdict mix per claim type, and a small pilot with its limits stated. See the results page.
+- The rules, with clause citations: [docs/RULES.md](docs/RULES.md). How verdicts were labelled: [docs/LABELLING-GUIDE.md](docs/LABELLING-GUIDE.md). What was run and changed: [docs/BUILD-LOG.md](docs/BUILD-LOG.md).
+
+## Limits
+Crowdsourced data. Claims are checked only where tagged or named. Text only: no pack, no lab result. Not legal advice. Protein claims use an assumed reference person (46 g a day lenient, 54 g strict, with a borderline note). The pilot numbers were measured under an earlier rules version and do not describe the current rules.
+
+## Run it (Node 24, no installs)
+```
+node --test                      # tests
+node scripts/fetch.mjs           # pull the OFF snapshot into data/ (throttled to 6 requests a minute)
+node scripts/fetch-extra.mjs     # optional: extend the snapshot
+node scripts/check.mjs           # run the rules; writes data/public-summary.json (and local per-product files that stay git-ignored)
+node scripts/build-public.mjs --link-prefix ""   # rebuild index.html from data/public-summary.json
+```
+The snapshot is not shipped here. `scripts/fetch.mjs` rebuilds it from OFF. Per-product output (`data/flags.json`, `data/review-items.json`) names products, so it is git-ignored and must not be published.
+
+## Layout
+- `index.html`: the results page (static, no network, strict Content-Security-Policy, text only through `textContent`). Served by GitHub Pages from the repository root.
+- `src/rules.mjs`: the rules engine, one dependency-free ES module. `src/mix.mjs`: aggregate counts. `src/ui/public.js`: page code.
+- `scripts/`: fetch, check, build-public.
+- `tests/`: `node --test`, using synthetic records only.
+- `data/public-summary.json`: the aggregate numbers behind the page.
+
+## Licences
+Code: MIT (`LICENSE`). Counts and other material derived from Open Food Facts: ODbL 1.0 (`LICENSE-DATA`). Data from Open Food Facts (openfoodfacts.org), ODbL 1.0; images CC BY-SA.

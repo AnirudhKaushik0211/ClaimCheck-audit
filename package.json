@@ -1,0 +1,14 @@
+{
+  "name": "claimcheck-audit",
+  "version": "0.1.0",
+  "description": "Do food claims on Indian packaged foods match their ingredient lists? Audit of Open Food Facts records (aggregate results only).",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "fetch": "node scripts/fetch.mjs",
+    "check": "node scripts/check.mjs",
+    "build": "node scripts/build-public.mjs --link-prefix \"\"",
+    "test": "node --test"
+  }
+}

@@ -1,0 +1,369 @@
+{
+ "snapshotFetchedAt": "2026-11-26T11:58:35.875Z",
+ "rulesHash": "2c4057825219c3d623c461e8371b15069eea1b1866471dbc73ae2b61c974a929",
+ "pilot": {
+  "rulesHash": "71a023a6e5dd1b3fbad8310fc031851963db9a2aebc32c81968732786df5ddc9",
+  "heldOutProducts": 34,
+  "aiAssistedLabels": 29,
+  "judgeable": 19,
+  "consistentProducts": 10,
+  "strictFalseAlarms": 0,
+  "contradictions": 2,
+  "contradictionsCaught": 1,
+  "precisionInterval": "21-100%"
+ },
+ "products": 713,
+ "claimLabelled": 713,
+ "withNutrition": 108,
+ "flaggedProducts": 29,
+ "reviewQueue": 31,
+ "groups": {
+  "ingredient": {
+   "counts": {
+    "no issue found": 653,
+    "possible mismatch": 21,
+    "debatable": 3,
+    "cannot check": 0
+   },
+   "total": 677
+  },
+  "nutrient": {
+   "counts": {
+    "no issue found": 6,
+    "possible mismatch": 7,
+    "debatable": 0,
+    "cannot check": 259
+   },
+   "total": 272
+  }
+ },
+ "perClaim": [
+  {
+   "id": "no-preservatives",
+   "title": "No preservatives",
+   "kind": "ingredient",
+   "counts": {
+    "no issue found": 374,
+    "possible mismatch": 2,
+    "debatable": 0,
+    "cannot check": 0
+   },
+   "total": 376
+  },
+  {
+   "id": "no-added-sugar",
+   "title": "No added sugar",
+   "kind": "ingredient",
+   "counts": {
+    "no issue found": 278,
+    "possible mismatch": 19,
+    "debatable": 3,
+    "cannot check": 0
+   },
+   "total": 300
+  },
+  {
+   "id": "no-added-salt",
+   "title": "No added salt (non-addition of sodium salts)",
+   "kind": "ingredient",
+   "counts": {
+    "no issue found": 1,
+    "possible mismatch": 0,
+    "debatable": 0,
+    "cannot check": 0
+   },
+   "total": 1
+  },
+  {
+   "id": "gluten-free",
+   "title": "Gluten free",
+   "kind": "lab-only",
+   "counts": {
+    "no issue found": 0,
+    "possible mismatch": 0,
+    "debatable": 0,
+    "cannot check": 77
+   },
+   "total": 77
+  },
+  {
+   "id": "lactose-free",
+   "title": "Lactose free",
+   "kind": "lab-only",
+   "counts": {
+    "no issue found": 0,
+    "possible mismatch": 0,
+    "debatable": 0,
+    "cannot check": 13
+   },
+   "total": 13
+  },
+  {
+   "id": "cholesterol",
+   "title": "Low or free of cholesterol",
+   "kind": "lab-only",
+   "counts": {
+    "no issue found": 0,
+    "possible mismatch": 0,
+    "debatable": 0,
+    "cannot check": 12
+   },
+   "total": 12
+  },
+  {
+   "id": "omega-3",
+   "title": "Omega-3 fatty acids",
+   "kind": "lab-only",
+   "counts": {
+    "no issue found": 0,
+    "possible mismatch": 0,
+    "debatable": 0,
+    "cannot check": 1
+   },
+   "total": 1
+  },
+  {
+   "id": "trans-fat-free",
+   "title": "Trans fat free",
+   "kind": "nutrient",
+   "counts": {
+    "no issue found": 0,
+    "possible mismatch": 0,
+    "debatable": 0,
+    "cannot check": 33
+   },
+   "total": 33
+  },
+  {
+   "id": "protein-source",
+   "title": "Source of protein",
+   "kind": "nutrient",
+   "counts": {
+    "no issue found": 1,
+    "possible mismatch": 1,
+    "debatable": 0,
+    "cannot check": 29
+   },
+   "total": 31
+  },
+  {
+   "id": "high-protein",
+   "title": "High protein",
+   "kind": "nutrient",
+   "counts": {
+    "no issue found": 0,
+    "possible mismatch": 2,
+    "debatable": 0,
+    "cannot check": 27
+   },
+   "total": 29
+  },
+  {
+   "id": "sugar-free",
+   "title": "Sugar(s) free",
+   "kind": "nutrient",
+   "counts": {
+    "no issue found": 1,
+    "possible mismatch": 0,
+    "debatable": 0,
+    "cannot check": 19
+   },
+   "total": 20
+  },
+  {
+   "id": "fibre-source",
+   "title": "Source of dietary fibre",
+   "kind": "nutrient",
+   "counts": {
+    "no issue found": 1,
+    "possible mismatch": 1,
+    "debatable": 0,
+    "cannot check": 17
+   },
+   "total": 19
+  },
+  {
+   "id": "high-fibre",
+   "title": "High / rich in dietary fibre",
+   "kind": "nutrient",
+   "counts": {
+    "no issue found": 1,
+    "possible mismatch": 0,
+    "debatable": 0,
+    "cannot check": 15
+   },
+   "total": 16
+  },
+  {
+   "id": "fat-free",
+   "title": "Fat free",
+   "kind": "nutrient",
+   "counts": {
+    "no issue found": 2,
+    "possible mismatch": 1,
+    "debatable": 0,
+    "cannot check": 5
+   },
+   "total": 8
+  },
+  {
+   "id": "low-fat",
+   "title": "Low fat",
+   "kind": "nutrient",
+   "counts": {
+    "no issue found": 0,
+    "possible mismatch": 1,
+    "debatable": 0,
+    "cannot check": 6
+   },
+   "total": 7
+  },
+  {
+   "id": "sodium-free",
+   "title": "Sodium free",
+   "kind": "nutrient",
+   "counts": {
+    "no issue found": 0,
+    "possible mismatch": 1,
+    "debatable": 0,
+    "cannot check": 2
+   },
+   "total": 3
+  },
+  {
+   "id": "low-sugar",
+   "title": "Low sugar(s)",
+   "kind": "nutrient",
+   "counts": {
+    "no issue found": 0,
+    "possible mismatch": 0,
+    "debatable": 0,
+    "cannot check": 2
+   },
+   "total": 2
+  },
+  {
+   "id": "low-sodium",
+   "title": "Low sodium",
+   "kind": "nutrient",
+   "counts": {
+    "no issue found": 0,
+    "possible mismatch": 0,
+    "debatable": 0,
+    "cannot check": 1
+   },
+   "total": 1
+  }
+ ],
+ "rules": [
+  {
+   "id": "no-added-sugar",
+   "title": "No added sugar",
+   "text": "A \"no added sugar\" claim needs ALL of: (i) no sugars of any type added (sucrose, glucose, honey, molasses, corn syrup and similar); (ii) no ingredient that contains sugars as an ingredient (jam, jelly, sweetened chocolate, sweetened fruit pieces); (iii) no sugar-containing ingredient that substitutes for added sugar (non-reconstituted concentrated fruit juice, dried fruit paste); (iv) sugar content not increased by other means (for example enzymes hydrolysing starch). If sugars are naturally present the claim may still be made, but the label must say \"CONTAINS NATURALLY OCCURRING SUGARS\".",
+   "citation": "FSS (Advertising and Claims) Regulations, 2018, compendium Version IV (14.12.2022), Reg 6(1)(a)(i)-(iv) and 6(1)(b). \"Sugars\" are all monosaccharides and disaccharides, Reg 2(1)(o); sweeteners, polyols and fibres such as fructo-oligosaccharides are not sugars."
+  },
+  {
+   "id": "no-preservatives",
+   "title": "No preservatives",
+   "text": "A claim of non-addition of an additive (here: preservatives) needs that the additive: (a) was not added or removed at manufacture; (b) is not contained in any ingredient, except where naturally present; (c) is allowed in that product; (d) has not been substituted by another additive giving equivalent characteristics. Only additives declared as, or functioning as, preservatives count. Acidity regulators, antioxidants and other classes do not.",
+   "citation": "FSS (Advertising and Claims) Regulations, 2018, compendium Version IV (14.12.2022), Reg 6(3). Functional classes come from the FSS (Food Product Standards and Food Additives) Regulations, 2011; the INS list used is in docs/RULES.md."
+  },
+  {
+   "id": "lactose-free",
+   "title": "Lactose free",
+   "text": "Cannot check from label text: lactose must not exceed 0.1 per cent., a lab test.",
+   "citation": "FSS (Advertising and Claims) Regulations, 2018, compendium Version IV (14.12.2022), Schedule I item 18; synonyms in Schedule II."
+  },
+  {
+   "id": "low-fat",
+   "title": "Low fat",
+   "text": "A \"low fat\" claim needs not more than 3 g fat per 100 g (solids) or 1.5 g per 100 ml (liquids). A mismatch is shown only when the value exists and every computable basis fails; no value means \"Cannot check\".",
+   "citation": "FSS (Advertising and Claims) Regulations, 2018, compendium Version IV (14.12.2022), Schedule I item 2 (fat); synonyms in Schedule II."
+  },
+  {
+   "id": "fat-free",
+   "title": "Fat free",
+   "text": "A \"fat free\" claim needs not more than 0.5 g fat per 100 g (solids) or 100 ml (liquids). A mismatch is shown only when the value exists and every computable basis fails; no value means \"Cannot check\".",
+   "citation": "FSS (Advertising and Claims) Regulations, 2018, compendium Version IV (14.12.2022), Schedule I item 2 (fat); synonyms in Schedule II."
+  },
+  {
+   "id": "gluten-free",
+   "title": "Gluten free",
+   "text": "Cannot check from label text: gluten must not exceed 20 mg/kg, a lab test.",
+   "citation": "FSS (Advertising and Claims) Regulations, 2018, compendium Version IV (14.12.2022), Schedule I item 19; synonyms in Schedule II."
+  },
+  {
+   "id": "trans-fat-free",
+   "title": "Trans fat free",
+   "text": "A \"trans fat free\" claim needs less than 0.2 g trans fat per 100 g (solids) or 100 ml (liquids); for edible oils and fats the limit is 1 g per 100 g or 100 ml. A mismatch is shown only when the value exists and every computable basis fails; no value means \"Cannot check\".",
+   "citation": "FSS (Advertising and Claims) Regulations, 2018, compendium Version IV (14.12.2022), Schedule I item 6 (trans fat); synonyms in Schedule II."
+  },
+  {
+   "id": "cholesterol",
+   "title": "Low or free of cholesterol",
+   "text": "Cannot check from label text: cholesterol (20 mg per 100 g low, 5 mg free) is a lab value that OFF rarely holds.",
+   "citation": "FSS (Advertising and Claims) Regulations, 2018, compendium Version IV (14.12.2022), Schedule I item 3; synonyms in Schedule II."
+  },
+  {
+   "id": "sugar-free",
+   "title": "Sugar(s) free",
+   "text": "A \"sugar(s) free\" claim needs not more than 0.5 g sugars per 100 g (solids) or 100 ml (liquids). Sweeteners and polyols are not sugars (Reg 2(1)(o)); they are shown as an Info note, never a mismatch. A mismatch is shown only when the value exists and every computable basis fails; no value means \"Cannot check\".",
+   "citation": "FSS (Advertising and Claims) Regulations, 2018, compendium Version IV (14.12.2022), Schedule I item 10 (sugars); synonyms in Schedule II."
+  },
+  {
+   "id": "high-fibre",
+   "title": "High / rich in dietary fibre",
+   "text": "A \"high / rich in dietary fibre\" claim needs at least 6 g fibre per 100 g (solids), or 3 g per 100 ml (liquids), or 3 g per 100 kcal. A mismatch is shown only when the value exists and every computable basis fails; no value means \"Cannot check\".",
+   "citation": "FSS (Advertising and Claims) Regulations, 2018, compendium Version IV (14.12.2022), Schedule I item 14 (fibre); synonyms in Schedule II."
+  },
+  {
+   "id": "fibre-source",
+   "title": "Source of dietary fibre",
+   "text": "A \"source of dietary fibre\" claim needs at least 3 g fibre per 100 g (solids), or 1.5 g per 100 ml (liquids), or 1.5 g per 100 kcal. A mismatch is shown only when the value exists and every computable basis fails; no value means \"Cannot check\".",
+   "citation": "FSS (Advertising and Claims) Regulations, 2018, compendium Version IV (14.12.2022), Schedule I item 14 (fibre); synonyms in Schedule II."
+  },
+  {
+   "id": "sodium-free",
+   "title": "Sodium free",
+   "text": "A \"sodium free\" claim needs not more than 0.005 g sodium per 100 g (solids) or 100 ml (liquids). A mismatch is shown only when the value exists and every computable basis fails; no value means \"Cannot check\".",
+   "citation": "FSS (Advertising and Claims) Regulations, 2018, compendium Version IV (14.12.2022), Schedule I item 13 (sodium); synonyms in Schedule II."
+  },
+  {
+   "id": "no-added-salt",
+   "title": "No added salt (non-addition of sodium salts)",
+   "text": "A claim of non-addition of sodium salts needs: (a) no added sodium salts, including but not limited to sodium chloride and sodium tripolyphosphate; (b) no ingredients that contain added sodium salts, including but not limited to sauces, pickles, pepperoni, soya sauce, salted fish and fish sauce; (c) no ingredients that contain sodium salts used to substitute for added salt, including but not limited to seaweed.",
+   "citation": "FSS (Advertising and Claims) Regulations, 2018, compendium Version IV (14.12.2022), Reg 6(2)(a), (b) and (c)."
+  },
+  {
+   "id": "high-protein",
+   "title": "High protein",
+   "text": "A \"rich in / high in protein\" claim needs, on any one basis: 20% of the RDA per 100 g (solids), or 10% of the RDA per 100 ml (liquids), or 10% of the RDA per 100 kcal, or 20% of the RDA per serving. The tool uses an RDA of 46 g/day (ICMR-NIN 2020, adult woman) and flags only when every computable basis fails.",
+   "citation": "FSS (Advertising and Claims) Regulations, 2018, compendium Version IV (14.12.2022), Schedule I item 11 (Protein); synonyms in Schedule II ('high' = 'rich'); RDA per Reg 2(1)(n) (ICMR-NIN 2020). The 46 g reference person is an assumption, see docs/RULES.md."
+  },
+  {
+   "id": "protein-source",
+   "title": "Source of protein",
+   "text": "A \"source of protein\" claim needs, on any one basis: 10% of the RDA per 100 g (solids), or 5% per 100 ml (liquids), or 5% per 100 kcal, or 10% per serving. The tool uses an RDA of 46 g/day (ICMR-NIN 2020, adult woman), shows a Borderline note when it passes at 46 g but fails at 54 g, and flags only when every computable basis fails.",
+   "citation": "FSS (Advertising and Claims) Regulations, 2018, compendium Version IV (14.12.2022), Schedule I item 11 (Protein); synonyms in Schedule II ('source' = provides, contains); RDA per Reg 2(1)(o)/(n), see docs/RULES.md."
+  },
+  {
+   "id": "low-sugar",
+   "title": "Low sugar(s)",
+   "text": "A \"low sugar(s)\" claim needs not more than 5 g sugars per 100 g (solids) or 2.5 g per 100 ml (liquids). Sweeteners and polyols are not sugars (Reg 2(1)(o)); they are shown as an Info note, never a mismatch. A mismatch is shown only when the value exists and every computable basis fails; no value means \"Cannot check\".",
+   "citation": "FSS (Advertising and Claims) Regulations, 2018, compendium Version IV (14.12.2022), Schedule I item 10 (sugars); synonyms in Schedule II."
+  },
+  {
+   "id": "low-sodium",
+   "title": "Low sodium",
+   "text": "A \"low sodium\" claim needs not more than 0.12 g sodium per 100 g (solids) or 100 ml (liquids). A mismatch is shown only when the value exists and every computable basis fails; no value means \"Cannot check\".",
+   "citation": "FSS (Advertising and Claims) Regulations, 2018, compendium Version IV (14.12.2022), Schedule I item 13 (sodium); synonyms in Schedule II."
+  },
+  {
+   "id": "omega-3",
+   "title": "Omega-3 fatty acids",
+   "text": "Cannot check from label text: needs ALA, EPA and DHA content, a lab test.",
+   "citation": "FSS (Advertising and Claims) Regulations, 2018, compendium Version IV (14.12.2022), Schedule I item 9; synonyms in Schedule II."
+  }
+ ],
+ "knownNutrientClaims": 14
+}

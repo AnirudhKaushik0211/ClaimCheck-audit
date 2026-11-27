@@ -1,0 +1,12 @@
+{
+  "_note": "SYNTHETIC TEST FIXTURE. These are NOT the owner's gold labels. They only exercise the eval maths.",
+  "items": [
+    {"code": "S1", "claim": "no-added-sugar", "flagged": true,  "label": "yes"},
+    {"code": "S2", "claim": "no-added-sugar", "flagged": true,  "label": "no"},
+    {"code": "S3", "claim": "no-added-sugar", "flagged": false, "label": "yes"},
+    {"code": "S4", "claim": "no-added-sugar", "flagged": false, "label": "no"},
+    {"code": "S5", "claim": "no-preservatives", "flagged": true, "label": "yes"},
+    {"code": "S6", "claim": "no-preservatives", "flagged": true, "label": "debatable"},
+    {"code": "S7", "claim": "high-protein", "flagged": false, "label": "debatable"}
+  ]
+}

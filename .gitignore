@@ -1,0 +1,10 @@
+# per-product output names products: never publish it
+data/snapshot.json
+data/flags.json
+data/review-items.json
+data/*.log
+data/*labels*.json
+data/*sample*.json
+docs/source/
+node_modules/
+*.log
