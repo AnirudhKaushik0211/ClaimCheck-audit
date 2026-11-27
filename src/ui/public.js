@@ -13,7 +13,7 @@
   const DATE = String(S.snapshotFetchedAt).slice(0, 10);
   const pct = (n, d) => (d ? Math.round((n / d) * 100) + '%' : 'n/a');
   const OUT = ['no issue found', 'possible mismatch', 'debatable', 'cannot check'];
-  const KIND = { ingredient: 'ingredient claim', nutrient: 'nutrient claim (needs nutrition data)', 'lab-only': 'lab-only claim (always cannot check)' };
+  const KIND = { ingredient: 'ingredient claim', nutrient: 'nutrient claim (needs nutrition data)', 'lab-only': 'lab-only claim (always cannot check)', family: 'claim family (ingredient and label text)' };
   const root = document.getElementById('app');
   const section = (title, ...kids) => h('section', null, h('h2', null, title), ...kids);
   const mixTable = (rows) => h('table', null,
@@ -35,7 +35,8 @@
       h('p', null, `Of ${S.groups.nutrient.total} nutrient and lab-only claim checks, ${S.groups.nutrient.counts['cannot check']} (${pct(S.groups.nutrient.counts['cannot check'], S.groups.nutrient.total)}) are "cannot check".`)),
     section('Verdict mix by claim type',
       h('p', { class: 'muted' }, 'Each row counts product-claim checks. A product with two claims is counted twice. "Cannot check" means the data needed is missing or needs a laboratory test.'),
-      mixTable([groupRow('All ingredient claims', S.groups.ingredient), groupRow('All nutrient and lab-only claims', S.groups.nutrient)]),
+      mixTable([groupRow('All ingredient claims', S.groups.ingredient), groupRow('All nutrient and lab-only claims', S.groups.nutrient), groupRow('Claim families: vegan, natural, pure, fresh, organic', S.groups.family)]),
+      h('p', { class: 'muted' }, 'For vegan, natural, pure and fresh claims a "possible mismatch" is an apparent inconsistency between the claim words and the ingredient list, for example a vegan claim next to whey. Organic claims, and the words traditional, original, authentic, genuine and real, always read "cannot check": they depend on certification or a label explanation, not on the ingredient list.'),
       h('h3', null, 'Per claim'), mixTable(S.perClaim.map((r) => ({ ...r, kind: KIND[r.kind] || r.kind }))),
       h('p', null, `${S.flaggedProducts} products have at least one flag; the review queue is ${S.reviewQueue} product-claim items.`),
       h('p', { class: 'muted' }, 'Whole dried fruit (raisins, dates and similar) is not flagged under "no added sugar", because Reg 6(1)(b) allows naturally present sugars. Paste, powder, syrup and concentrate still are.')),

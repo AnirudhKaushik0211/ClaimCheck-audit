@@ -360,7 +360,7 @@ test('detectClaims: look-alikes are not claims', () => {
 test('claimsFor merges OFF label tags with claims found in the name and labels', () => {
   const p = { product_name: 'Oat Bites Sugar Free, High Fibre', labels: ['en:vegetarian', 'en:low-fat', 'en:no-added-sugar'], claims: ['no-added-sugar'] };
   assert.deepEqual(claimsFor(p).sort(), ['high-fibre', 'low-fat', 'no-added-sugar', 'sugar-free']);
-  assert.deepEqual(claimsFor({ product_name: 'Plain', labels: 'en:organic', claims: ['high-protein'] }), ['high-protein']);
+  assert.deepEqual(claimsFor({ product_name: 'Plain', labels: 'en:organic', claims: ['high-protein'] }), ['high-protein', 'organic']); // organic is a claim family since 0.3.0
   assert.deepEqual(claimsFor({}), []);
 });
 

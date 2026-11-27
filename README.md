@@ -1,5 +1,5 @@
 # ClaimCheck-audit
-Do food claims on Indian packaged foods match their ingredient lists? This project checks claims such as "no added sugar", "no preservatives" and "high protein" against the ingredient text and nutrition numbers in [Open Food Facts](https://world.openfoodfacts.org) (OFF), using rules read from the FSS (Advertising and Claims) Regulations, 2018, compendium Version IV (14.12.2022).
+Do food claims on Indian packaged foods match their ingredient lists? This project checks claims such as "no added sugar", "no preservatives", "high protein", "vegan", "natural", "pure" and "organic" against the ingredient text and nutrition numbers in [Open Food Facts](https://world.openfoodfacts.org) (OFF), using rules read from the FSS (Advertising and Claims) Regulations, 2018, compendium Version IV (14.12.2022).
 
 **Results page** (counts only, no product or brand names): <https://anirudhkaushik0211.github.io/ClaimCheck-audit/>
 **Browser extension** that runs the same rules on Amazon.in product pages: <https://github.com/AnirudhKaushik0211/ClaimCheck-extension>

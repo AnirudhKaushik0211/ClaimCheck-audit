@@ -83,6 +83,12 @@ Illustrative; real items differ in detail.
 | No added salt | Corn, seaweed | **Yes** | Seaweed is listed as a salt substitute, 6(2)(c). |
 | Gluten free | Any | **Cannot judge** | Needs lab data (20 mg/kg). |
 
+## Claim families (vegan, natural, pure, fresh, organic): not part of the held-out set
+These claims were added after the held-out set was frozen, so no one has labelled them and the pilot numbers say nothing about them. If you label them later, use the regulation text only (no stricter personal standard) and the benefit of the doubt:
+- **Vegan**: an animal-derived ingredient in the list (milk, whey, honey, gelatin, shellac, carmine and so on) is an inconsistency. "May contain milk" is only a cross-contact advisory, so it is not one. INS 471/472, flavours and vitamin D3 could be either; record "cannot judge". The vegan logo cannot be judged from text.
+- **Natural**: a food with 2 or more ingredients should not itself be called "natural"; "made from natural ingredients" is allowed if every ingredient qualifies (an artificial colour, nature-identical flavour or preservative disqualifies it). A single-ingredient food called natural is consistent. "Natural sweetener" describing one ingredient is not a claim about the whole food. A brand name that contains "Natural" is not a claim; record "brand name".
+- **Pure**: only a single-ingredient food; "made with pure ingredients" is allowed on compound foods. **Fresh**: never a mismatch from text.
+- **Organic, traditional, original, authentic, genuine, real**: always "cannot judge" from text.
 ## What to record
 
 Per item: the claim you judged, the verdict, **AI consulted** (tick if used), and **Borderline** where it applies. Download `heldout-labels.json` into `data/`. Labels are final once the rules hash in `docs/BUILD-LOG.md` is recorded; the rules do not change after you start.

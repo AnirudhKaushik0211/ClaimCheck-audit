@@ -1,6 +1,6 @@
 {
  "snapshotFetchedAt": "2026-11-26T11:58:35.875Z",
- "rulesHash": "2c4057825219c3d623c461e8371b15069eea1b1866471dbc73ae2b61c974a929",
+ "rulesHash": "c2c05b103f714fbc5087ffb41587c733335f0fb845e43849c9bb71c93cdc5931",
  "pilot": {
   "rulesHash": "71a023a6e5dd1b3fbad8310fc031851963db9a2aebc32c81968732786df5ddc9",
   "heldOutProducts": 34,
@@ -15,8 +15,8 @@
  "products": 713,
  "claimLabelled": 713,
  "withNutrition": 108,
- "flaggedProducts": 29,
- "reviewQueue": 31,
+ "flaggedProducts": 33,
+ "reviewQueue": 35,
  "groups": {
   "ingredient": {
    "counts": {
@@ -35,9 +35,90 @@
     "cannot check": 259
    },
    "total": 272
+  },
+  "family": {
+   "counts": {
+    "no issue found": 52,
+    "possible mismatch": 4,
+    "debatable": 0,
+    "cannot check": 39
+   },
+   "total": 95
   }
  },
  "perClaim": [
+  {
+   "id": "vegan",
+   "title": "Vegan",
+   "kind": "family",
+   "counts": {
+    "no issue found": 28,
+    "possible mismatch": 0,
+    "debatable": 0,
+    "cannot check": 18
+   },
+   "total": 46
+  },
+  {
+   "id": "natural",
+   "title": "Natural",
+   "kind": "family",
+   "counts": {
+    "no issue found": 16,
+    "possible mismatch": 4,
+    "debatable": 0,
+    "cannot check": 3
+   },
+   "total": 23
+  },
+  {
+   "id": "organic",
+   "title": "Organic",
+   "kind": "family",
+   "counts": {
+    "no issue found": 0,
+    "possible mismatch": 0,
+    "debatable": 0,
+    "cannot check": 9
+   },
+   "total": 9
+  },
+  {
+   "id": "fresh",
+   "title": "Fresh",
+   "kind": "family",
+   "counts": {
+    "no issue found": 8,
+    "possible mismatch": 0,
+    "debatable": 0,
+    "cannot check": 1
+   },
+   "total": 9
+  },
+  {
+   "id": "provenance-words",
+   "title": "Authentic, genuine, real, traditional, original",
+   "kind": "family",
+   "counts": {
+    "no issue found": 0,
+    "possible mismatch": 0,
+    "debatable": 0,
+    "cannot check": 5
+   },
+   "total": 5
+  },
+  {
+   "id": "pure",
+   "title": "Pure",
+   "kind": "family",
+   "counts": {
+    "no issue found": 0,
+    "possible mismatch": 0,
+    "debatable": 0,
+    "cannot check": 3
+   },
+   "total": 3
+  },
   {
    "id": "no-preservatives",
    "title": "No preservatives",
@@ -287,10 +368,34 @@
    "citation": "FSS (Advertising and Claims) Regulations, 2018, compendium Version IV (14.12.2022), Schedule I item 2 (fat); synonyms in Schedule II."
   },
   {
+   "id": "provenance-words",
+   "title": "Authentic, genuine, real, traditional, original",
+   "text": "\"Authentic\", \"genuine\" and \"real\" may be used only if the label also explains in what way the quality is tangibly justified. \"Traditional\" needs a recipe or method that has existed, substantially unchanged, for thirty years. \"Original\" needs a traceable formulation that has stayed essentially unchanged, and the product must remain available as the standard product when variants are introduced. None of this can be checked from page text.",
+   "citation": "FSS (Advertising and Claims) Regulations, 2018, compendium Version IV (14.12.2022), Schedule V items 4, 5 and 6; Reg 9(2)."
+  },
+  {
    "id": "gluten-free",
    "title": "Gluten free",
    "text": "Cannot check from label text: gluten must not exceed 20 mg/kg, a lab test.",
    "citation": "FSS (Advertising and Claims) Regulations, 2018, compendium Version IV (14.12.2022), Schedule I item 19; synonyms in Schedule II."
+  },
+  {
+   "id": "vegan",
+   "title": "Vegan",
+   "text": "Vegan food is food or a food ingredient, including additives, flavourings, enzymes, carriers and processing aids, that is not of animal origin, and in which nothing of animal origin was used at any stage of production and processing. ClaimCheck reads the ingredient list only: an animal-derived ingredient is shown as an apparent inconsistency; a \"may contain\" advisory (cross-contact, Reg 3(4)) and additives whose origin is unknown (INS 471/472, L-cysteine, flavours, vitamin D3) are notes. The vegan logo and the animal-testing rule cannot be checked from page text.",
+   "citation": "FSS (Vegan Foods) Regulations, 2022, compendium Version I (26.10.2026 as printed), Reg 2(1)(a) (definition), Reg 3(2) (no animal testing), Reg 3(4) (unintended presence of non-vegan substances), Reg 4(2) (logo on every package, after approval)."
+  },
+  {
+   "id": "natural",
+   "title": "Natural",
+   "text": "\"Natural\" may describe a single food from a recognised source (plant, animal, microorganism or mineral) to which nothing has been added and which has had only processing that makes it fit to eat (smoking without chemicals, roasting, blanching, dehydration, physical refining, freezing, concentration, pasteurisation, sterilisation, fermentation, packaging without chemicals or preservatives), or permitted additives obtained from natural sources by physical processing. Composite foods shall not be described as \"natural\", but may be described as \"made from natural ingredients\" if every ingredient and additive meets that test. \"Real\" or \"genuine\" used in place of \"natural\" follows the same principle. \"Natural goodness\", \"naturally better\" and \"nature's way\" shall not be used. A brand or fancy name that uses these words where it is likely to mislead needs a front-of-pack disclaimer.",
+   "citation": "FSS (Advertising and Claims) Regulations, 2018, compendium Version IV (14.12.2022), Schedule V item 1(a), (b), (c) and its two provisos; Reg 9(2) (these words follow Schedule V); Reg 4(7) (brand or fancy names)."
+  },
+  {
+   "id": "organic",
+   "title": "Organic",
+   "text": "Organic food must comply with NPOP, PGS-India or another notified system. Labelling must convey full and accurate information on the organic status, and the pack may carry a certification mark in addition to the FSSAI organic logo. Small original producers selling directly to the consumer are exempt. Organic status rests on certification, so ClaimCheck never reports an inconsistency for this claim.",
+   "citation": "FSS (Organic Foods) Regulations, 2017, compendium Version II (01.06.2022), Reg 4(1) (NPOP, PGS-India or notified system), Reg 4(2) (small producers exempt), Reg 5(1) (labelling)."
   },
   {
    "id": "trans-fat-free",
@@ -335,6 +440,12 @@
    "citation": "FSS (Advertising and Claims) Regulations, 2018, compendium Version IV (14.12.2022), Reg 6(2)(a), (b) and (c)."
   },
   {
+   "id": "fresh",
+   "title": "Fresh",
+   "text": "\"Fresh\" may be used only on products not processed in any manner except washing, peeling, chilling, trimming, cutting, or irradiation not above 1 kGy, or other processing needed for safety without altering the basic characteristics. \"Frozen from fresh\" and similar wording is allowed. A claim on a processed or packaged food is shown as a note only, because the page text cannot show how the food was processed.",
+   "citation": "FSS (Advertising and Claims) Regulations, 2018, compendium Version IV (14.12.2022), Schedule V item 2(a) and (b); Reg 9(2)."
+  },
+  {
    "id": "high-protein",
    "title": "High protein",
    "text": "A \"rich in / high in protein\" claim needs, on any one basis: 20% of the RDA per 100 g (solids), or 10% of the RDA per 100 ml (liquids), or 10% of the RDA per 100 kcal, or 20% of the RDA per serving. The tool uses an RDA of 46 g/day (ICMR-NIN 2020, adult woman) and flags only when every computable basis fails.",
@@ -357,6 +468,12 @@
    "title": "Low sodium",
    "text": "A \"low sodium\" claim needs not more than 0.12 g sodium per 100 g (solids) or 100 ml (liquids). A mismatch is shown only when the value exists and every computable basis fails; no value means \"Cannot check\".",
    "citation": "FSS (Advertising and Claims) Regulations, 2018, compendium Version IV (14.12.2022), Schedule I item 13 (sodium); synonyms in Schedule II."
+  },
+  {
+   "id": "pure",
+   "title": "Pure",
+   "text": "\"Pure\" may describe only a single-ingredient food to which nothing has been added and which is free from avoidable contamination. Compound foods shall not generally be described as \"pure\", but may be described as \"made with pure ingredients\" if every ingredient meets that test.",
+   "citation": "FSS (Advertising and Claims) Regulations, 2018, compendium Version IV (14.12.2022), Schedule V item 3(a) and (b); Reg 9(2)."
   },
   {
    "id": "omega-3",
