@@ -1,4 +1,24 @@
-# ClaimCheck-audit
+<div align="center">
+
+# ClaimCheck: checking Indian food-label claims against FSSAI rules
+
+**Checks food-label claims on Amazon.in against India's FSSAI rules, on the product page.**
+
+<img src="docs/screenshots/mismatch-no-added-sugar.png" alt="ClaimCheck panel on a synthetic product page: possible mismatch, the label says No Added Sugar and the ingredients list jaggery" width="560">
+
+`FSSAI rules, clause-cited` · `Reads pack photos on-device` · `Nothing leaves your browser`
+
+**[Install the extension](https://github.com/AnirudhKaushik0211/ClaimCheck-extension#install)** · **[See results](https://anirudhkaushik0211.github.io/ClaimCheck-audit/)**
+
+</div>
+
+## The project in two parts
+- **Browser extension** (Chrome and Edge): checks the Amazon.in product page you are viewing. Who it helps: shoppers watching sugar, vegans, parents, fitness buyers, and catalogue, compliance and research teams.
+- **Data audit** (this repo): runs the same rules over Indian products in Open Food Facts. Headline finding: only about 15% of claim-labelled products carry any nutrition data, so most nutrient claims cannot be checked from public data.
+
+Built by Anirudh Kaushik, who specified the product, rules and evaluation; implemented with AI coding agents. Screenshots use invented products.
+
+## Audit details
 Do food claims on Indian packaged foods match their ingredient lists? This project checks claims such as "no added sugar", "no preservatives", "high protein", "vegan", "natural", "pure" and "organic" against the ingredient text and nutrition numbers in [Open Food Facts](https://world.openfoodfacts.org) (OFF), using rules read from the FSS (Advertising and Claims) Regulations, 2018, compendium Version IV (14.12.2022).
 
 **Results page** (counts only, no product or brand names): <https://anirudhkaushik0211.github.io/ClaimCheck-audit/>
