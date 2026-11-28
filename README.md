@@ -62,7 +62,7 @@ Code: MIT (`LICENSE`). Counts and other material derived from Open Food Facts: O
 ## More projects by Anirudh
 
 - **listing-mismatch**: Catches product listings whose photo contradicts the text. [Site](https://anirudhkaushik0211.github.io/listing-mismatch/) · [GitHub](https://github.com/AnirudhKaushik0211/listing-mismatch)
-- **ListingCheck**: Flags product-listing contradictions that lead to returns. [GitHub](https://github.com/AnirudhKaushik0211/ListingCheck-extension)
+- **ListingCheck**: Flags product-listing contradictions that lead to returns. [Site](https://anirudhkaushik0211.github.io/ListingCheck-extension/)
 
 ---
 
