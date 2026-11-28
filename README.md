@@ -16,7 +16,7 @@
 - **Browser extension** (Chrome and Edge): checks the Amazon.in product page you are viewing. Who it helps: shoppers watching sugar, vegans, parents, fitness buyers, and catalogue, compliance and research teams.
 - **Data audit** (this repo): runs the same rules over Indian products in Open Food Facts. Headline finding: only about 15% of claim-labelled products carry any nutrition data, so most nutrient claims cannot be checked from public data.
 
-Built by Anirudh Kaushik, who specified the product, rules and evaluation; implemented with AI coding agents. Screenshots use invented products.
+Specified by Anirudh Kaushik (product, rules and evaluation); implemented with AI coding agents. Screenshots use invented products.
 
 ## Audit details
 Do food claims on Indian packaged foods match their ingredient lists? This project checks claims such as "no added sugar", "no preservatives", "high protein", "vegan", "natural", "pure" and "organic" against the ingredient text and nutrition numbers in [Open Food Facts](https://world.openfoodfacts.org) (OFF), using rules read from the FSS (Advertising and Claims) Regulations, 2018, compendium Version IV (14.12.2022).
@@ -58,3 +58,12 @@ The snapshot is not shipped here. `scripts/fetch.mjs` rebuilds it from OFF. Per-
 
 ## Licences
 Code: MIT (`LICENSE`). Counts and other material derived from Open Food Facts: ODbL 1.0 (`LICENSE-DATA`). Data from Open Food Facts (openfoodfacts.org), ODbL 1.0; images CC BY-SA.
+
+## More projects by Anirudh
+
+- **listing-mismatch**: Catches product listings whose photo contradicts the text. [Site](https://anirudhkaushik0211.github.io/listing-mismatch/) · [GitHub](https://github.com/AnirudhKaushik0211/listing-mismatch)
+
+---
+
+Built by Anirudh Kaushik, Account Consultant at Amazon, working on catalogue quality. [LinkedIn](https://www.linkedin.com/in/anirudh-kaushik0211/)  
+<sub>Personal project. Not affiliated with, endorsed by, or using any data from Amazon.</sub>
