@@ -3,7 +3,14 @@ Do food claims on Indian packaged foods match their ingredient lists? This proje
 
 **Results page** (counts only, no product or brand names): <https://anirudhkaushik0211.github.io/ClaimCheck-audit/>
 **Browser extension** that runs the same rules on Amazon.in product pages: <https://github.com/AnirudhKaushik0211/ClaimCheck-extension>
+Rules version c2c05b1 (sha256 of src/rules.mjs). The same rules run in the ClaimCheck browser extension. Extension repo: <https://github.com/AnirudhKaushik0211/ClaimCheck-extension>. Extension changelog: <https://github.com/AnirudhKaushik0211/ClaimCheck-extension/blob/main/CHANGELOG.md>
 
+## Claim families covered
+- Nutrient claims (Schedule I).
+- Non-addition claims: sugar, salt, preservatives (Reg 6).
+- Vegan (FSS Vegan Foods Regulations 2022).
+- Natural, pure, fresh and provenance words (Schedule V).
+- Organic (FSS Organic Foods Regulations 2017). Always cannot-check from text.
 ## What you will find
 - Only about 15% of claim-labelled Indian products in OFF have any nutrition data, so most nutrient claims cannot be checked from public data. The tool says "cannot check" instead of guessing.
 - A verdict mix per claim type, and a small pilot with its limits stated. See the results page.
